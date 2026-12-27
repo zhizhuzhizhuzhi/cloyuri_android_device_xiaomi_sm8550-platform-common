@@ -19,10 +19,6 @@ PRODUCT_SOONG_NAMESPACES += \
     device/xiaomi/sm8550-platform-common \
     hardware/xiaomi
 
-# AAPT
-PRODUCT_AAPT_CONFIG := normal
-PRODUCT_AAPT_PREF_CONFIG := xxhdpi
-
 # A/B
 ENABLE_AB := true
 ENABLE_VIRTUAL_AB := true
